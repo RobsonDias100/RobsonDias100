@@ -54,9 +54,9 @@
 - **PT:** Desenvolvimento e gestão ponta a ponta de aplicação web voltada à estruturação de currículos — desde levantamento de requisitos, backlog e documentação de processos até o deploy em produção.
 - **EN:** *End-to-end product development and management of a web platform for resume building — from requirements gathering and backlog management to production deployment.*
 
-### 💰 [Monitor_Cripto — Sistema de Monitoramento](https://github.com/RobsonDias100/Monitor_Cripto)
-- **PT:** Sistema para monitoramento de criptomoedas com coleta automática de dados, processamento em **Rust/Go** e visualização em **Flutter/Dart**.
-- **EN:** *Cryptocurrency monitoring system with automated data ingestion, **Rust/Go** processing, and **Flutter/Dart** visualization.*
+### 💰 [CriptoDuelo — Monitor de Criptomoedas (Versão Final)](https://github.com/RobsonDias100/Monitor-Cripto-Final)
+- **PT:** Sistema full-stack para monitoramento de criptomoedas com coleta em **Rust**, API REST em **Go/SQLite**, app **Flutter/Dart** e **Firebase** (Auth + Firestore), incluindo vídeo de demonstração. *(Veja também o [Protótipo Inicial v1](https://github.com/RobsonDias100/Monitor_Cripto)).*
+- **EN:** *Full-stack cryptocurrency monitoring system with **Rust** collector, **Go/SQLite** REST API, **Flutter/Dart** app, and **Firebase** (Auth + Firestore), including video demo.*
 
 ### ✈️ LOTS Aerodesign & Conquistas Acadêmicas
 - **PT:** Assessor de Cargas e Aeroelasticidade na equipe **LOTS Aerodesign** (rotinas em MATLAB e planilhas analíticas em Excel) | **4x Medalhista de Bronze na OBMEP** (2017–2021) | CR **8,5/10** na UNIFEI.
