@@ -34,7 +34,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-* **Dados & Estatística / Data & Statistics:** Modelagem GLARMA-Gama, Séries Temporais, Limpeza e Imputação de Dados (KNN, MICE, SARIMAX), Análise Exploratória, Excel Avançado (ENAP), SQL.
+* **Dados & Estatística / Data & Statistics:** Modelagem GLARMA-Gama, Séries Temporais, Limpeza e Imputação de Dados (KNN, MICE, SARIMAX), Análise Exploratória, Excel Intermediário, SQL.
 * **IA & Automação / AI & Automation:** Visão Computacional (YOLO/OpenCV), IA Generativa (Copilot), Automação de Rotinas e Processos.
 * **Engenharia & Produto / Engineering & Product:** Levantamento de Requisitos, Gestão de Backlog, Sistemas de Controle e Simulação Numérica (MATLAB).
 
