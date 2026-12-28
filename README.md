@@ -42,6 +42,10 @@
 
 ## 🏆 Experiência, Projetos & Conquistas | Experience & Achievements
 
+### ⚖️ [Análise e Precificação de Dados Judiciais (Python, SQL & Streamlit)](https://github.com/RobsonDias100/analise-dados-judiciais)
+- **PT:** Pipeline ponta a ponta em **Python** para coleta pública (API DataJud/CNJ + Web Scraping ético), ETL com **Pandas**, banco **PostgreSQL/SQLite**, modelagem financeira (VPL/Monte Carlo) e dashboard em **Streamlit** + Excel/Power BI.
+- **EN:** *End-to-end **Python** pipeline for public judicial data collection (DataJud/CNJ API + ethical Web Scraping), **Pandas** ETL, **PostgreSQL/SQLite**, financial/risk modeling (NPV/Monte Carlo), and **Streamlit**/Power BI analytics.*
+
 ### 🔬 [Pesquisa Científica & Análise de Dados (IC — Modelo GLARMA)](https://github.com/RobsonDias100/Modelo-GLARMA)
 - **PT:** Iniciação Científica focada em tratamento, imputação e modelagem de séries temporais (**GLARMA-Gama**) em **R e Python** para previsão de material particulado (PM10 e PM2.5) e qualidade do ar em Itabira/MG.
 - **EN:** *Undergraduate research on time series preprocessing, imputation, and **GLARMA-Gamma** modeling in **R and Python** to forecast particulate matter (PM10/PM2.5) and air quality in Itabira, MG.*
@@ -73,6 +77,7 @@
 
 ## 🤝 Contato | Contact
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robson-dias-carvalho)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robsondias653@gmail.com)
 
 ---
