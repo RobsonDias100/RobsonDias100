@@ -63,8 +63,8 @@
 - **EN:** *Full-stack cryptocurrency monitoring system with **Rust** collector, **Go/SQLite** REST API, **Flutter/Dart** app, and **Firebase** (Auth + Firestore), including video demo.*
 
 ### ✈️ LOTS Aerodesign & Conquistas Acadêmicas
-- **PT:** Assessor de Cargas e Aeroelasticidade na equipe **LOTS Aerodesign** (rotinas em MATLAB e planilhas analíticas em Excel) | **4x Medalhista de Bronze na OBMEP** (2017–2021) | CR **8,5/10** na UNIFEI.
-- **EN:** *Loads & Aeroelasticity Advisor at **LOTS Aerodesign** (MATLAB/Excel) | **4x Bronze Medalist at OBMEP** | GPA **8.5/10** at UNIFEI.*
+- **PT:** Assessor de Cargas e Aeroelasticidade na equipe **LOTS Aerodesign** (rotinas em MATLAB e planilhas analíticas em Excel) | **4x Medalhista de Bronze na OBMEP** (2017–2021) | CR **8,6/10** na UNIFEI.
+- **EN:** *Loads & Aeroelasticity Advisor at **LOTS Aerodesign** (MATLAB/Excel) | **4x Bronze Medalist at OBMEP** | GPA **8.6/10** at UNIFEI.*
 
 ---
 
